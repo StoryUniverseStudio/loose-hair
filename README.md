@@ -97,5 +97,6 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.2.0:** hangs down when the head of a [Human figure](https://github.com/StoryUniverseStudio/human-figure) tilts, and rests better on clothes. On a body that isn't posed, with no clothes chosen, nothing changes
 - **1.1.0:** adds Locs and Plaited, for locs and box braids. Both start off, and hair made with 1.0.0 stays the same
 - **1.0.0:** first version

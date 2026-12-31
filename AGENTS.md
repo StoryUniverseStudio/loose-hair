@@ -46,6 +46,7 @@ put(obj, group, Body=body, Length=0.34, Curl=1.0, Curl_size=0.016, Lock_size=0.0
 - **Curl size and Lock size go together.** Keep Lock size a little under Curl size, or the locks look like wires.
 - **Locs** is meant to be 0 or 1. Locks with too few hairs, which happens at the hairline, become short edge hair, so they don't hang over the face as wisps.
 - **Frizz above about 0.3** loosens the curls, as an afro needs. Below that, the hairs in a lock share one path.
+- **On a posed body,** choose the bent body as Body. The hair hangs down from a tilted head by the values that [Human rig](https://github.com/StoryUniverseStudio/human-rig) stores on the skin.
 - **Material:** `Hair`. [Hair](https://github.com/StoryUniverseStudio/hair) is made for it.
 - **On a Mac,** turn off MetalRT in the Cycles settings for close-ups. It can draw dots at the tips of hairs.
 

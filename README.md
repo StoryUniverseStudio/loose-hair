@@ -5,6 +5,7 @@ Loose hair for Blender, strand by strand, from a tight afro to long and straight
 ![Ringlets, tight coils, and long straight hair](images/preview.jpg)
 
 - **One part, many styles:** afro, coils, ringlets, waves, a bob, or long and straight
+- **Locs and box braids** too
 - **Real strands:** about 50,000 to 65,000 at Hero
 - **Rests on what is under it:** the head, neck and shoulders, and a piece of clothing if you choose one
 - **Fits any head** made with Human body, at any age
@@ -20,7 +21,7 @@ Made and tested in Blender 5.3 with Cycles. Older versions haven't been tested. 
 
 ![An afro, waves, a bob, and long hair from the back](images/more.jpg)
 
-The grey bodysuit is only for the pictures. It isn't included. These settings make each look:
+The grey bodysuit is only for the pictures. It isn't included. These settings make each look. Locs and Plaited are 0 unless the notes under the table say otherwise:
 
 | Look | Length | Layers | Stand up | Volume | Swept back | Curl | Curl size | Frizz | Lock size | Clumping | Hairs |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -30,6 +31,12 @@ The grey bodysuit is only for the pictures. It isn't included. These settings ma
 | Waves | 420 mm | 0.35 | 0 | 1.4 | 0.62 | 0.22 | 50 mm | 0.15 | 20 mm | 0.6 | 120 |
 | Bob | 270 mm | 0 | 0 | 1 | 0.45 | 0 | 12 mm | 0.25 | 8 mm | 0.6 | 120 |
 | Long and straight | 550 mm | 0.15 | 0 | 1 | 0.62 | 0 | 12 mm | 0.25 | 8 mm | 0.6 | 120 |
+
+![Locs from the front, and box braids from the front and back](images/locs.jpg)
+
+**Locs:** Locs 1, Length 320 mm, Layers 0.7, Volume 0.6, Swept back 0.6, Lock size 24 mm, Frizz 0.2.
+
+**Box braids:** Locs 1, Plaited 1, Length 480 mm, Layers 0.5, Volume 0.6, Swept back 0.6, Lock size 20 mm, Frizz 0.1, Hairs 90.
 
 ## Settings
 
@@ -50,6 +57,8 @@ The grey bodysuit is only for the pictures. It isn't included. These settings ma
 | Frizz | Hairs that leave their curl | 0 to 1 |
 | Lock size | Across the root of one lock of hair | 2 to 30 mm |
 | Clumping |  | 0 to 1 |
+| Locs | 1 turns every lock into one solid rope of hair. Use a Lock size of about 0.02 | 0 to 1 |
+| Plaited | With Locs. 1 plaits each one, for box braids | 0 to 1 |
 | Hairline | Moves the front up | -12 to 30 mm |
 | Temples | How far the hair has gone back at the temples | 0 to 40 mm |
 | Hair width |  | 0.02 to 0.2 mm |
@@ -59,7 +68,7 @@ The grey bodysuit is only for the pictures. It isn't included. These settings ma
 
 ## Limits
 
-- It's only for hair worn untied. It can't make ponytails, buns, braids or locs.
+- It's only for hair worn untied. For ponytails, buns and braids, use [Tied hair](https://github.com/StoryUniverseStudio/tied-hair).
 - The strands don't move with wind or motion. They settle again when the body changes.
 - Swept back at 1 still shows a little of the parting.
 - At Background, a few hairs can pass through the skin.
@@ -88,4 +97,5 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.1.0:** adds Locs and Plaited, for locs and box braids. Both start off, and hair made with 1.0.0 stays the same
 - **1.0.0:** first version

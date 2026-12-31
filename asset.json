@@ -4,11 +4,26 @@
   "name": "loose-hair",
   "title": "Loose hair",
   "description": "Loose hair for Blender, strand by strand, from a tight afro to long and straight. It rests on the head and shoulders, and fits any head shape.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "model",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/loose-hair",
-  "tags": ["afro", "bob", "character", "coils", "curly", "hair", "hairstyle", "head", "human", "long-hair", "ringlets", "waves"],
+  "tags": [
+    "afro",
+    "bob",
+    "box-braids",
+    "character",
+    "coils",
+    "curly",
+    "hair",
+    "hairstyle",
+    "head",
+    "human",
+    "locs",
+    "long-hair",
+    "ringlets",
+    "waves"
+  ],
   "thumbnail": "images/thumbnail.jpg",
   "blender": {"tested": "5.3"},
   "interface": {
@@ -126,6 +141,24 @@
             "description": "Across the root of one lock of hair"
           },
           {"name": "Clumping", "type": "number", "unit": "factor", "default": 0.6, "min": 0.0, "max": 1.0},
+          {
+            "name": "Locs",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "1 turns every lock into one solid rope of hair. Use a Lock size of about 0.02"
+          },
+          {
+            "name": "Plaited",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "With Locs. 1 plaits each one, for box braids"
+          },
           {
             "name": "Hairline",
             "type": "number",

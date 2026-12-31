@@ -1,0 +1,154 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
+  "schema": 1,
+  "name": "loose-hair",
+  "title": "Loose hair",
+  "description": "Loose hair for Blender, strand by strand, from a tight afro to long and straight. It rests on the head and shoulders, and fits any head shape.",
+  "version": "1.0.0",
+  "type": "model",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/loose-hair",
+  "tags": ["afro", "bob", "character", "coils", "curly", "hair", "hairstyle", "head", "human", "long-hair", "ringlets", "waves"],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {"tested": "5.3"},
+  "interface": {
+    "offers": [
+      {
+        "name": "Loose hair",
+        "kind": "node_group",
+        "file": "Loose hair.blend",
+        "settings": [
+          {"name": "Body", "type": "object", "description": "The Human body to sit on"},
+          {
+            "name": "Detail",
+            "type": "choice",
+            "default": "Hero",
+            "choices": ["Hero", "Standard", "Background"],
+            "description": "Hero for close-ups, Standard for a few metres away, Background for filling a scene"
+          },
+          {"name": "Clothes", "type": "object", "description": "Something else for it to rest on, such as a shirt. Leave it empty for none"},
+          {
+            "name": "Hairs",
+            "type": "number",
+            "default": 120.0,
+            "min": 0.0,
+            "max": 300.0,
+            "description": "For each square centimetre at Hero"
+          },
+          {
+            "name": "Length",
+            "type": "number",
+            "unit": "m",
+            "default": 0.3,
+            "min": 0.01,
+            "max": 0.7,
+            "description": "Of the longest hair, along the strand"
+          },
+          {
+            "name": "Layers",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.25,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "0 cuts everything to one level, like a bob. 1 makes every hair the same length"
+          },
+          {
+            "name": "Stand up",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "0 hangs under its own weight. 1 stands straight out, like an afro"
+          },
+          {
+            "name": "Volume",
+            "type": "number",
+            "unit": "factor",
+            "default": 1.0,
+            "min": 0.0,
+            "max": 3.0,
+            "description": "How far it lies off the head"
+          },
+          {
+            "name": "Parting",
+            "type": "number",
+            "unit": "m",
+            "default": 0.02,
+            "min": -0.05,
+            "max": 0.05,
+            "description": "Where it parts. Positive is towards the person's own left"
+          },
+          {
+            "name": "Swept back",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.45,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "1 combs it straight back, with little parting"
+          },
+          {
+            "name": "Curl",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "0 is straight, about 0.3 is wavy, and 1 is full curls"
+          },
+          {
+            "name": "Curl size",
+            "type": "number",
+            "unit": "m",
+            "default": 0.012,
+            "min": 0.002,
+            "max": 0.05,
+            "description": "Across one curl"
+          },
+          {
+            "name": "Frizz",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.25,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Hairs that leave their curl"
+          },
+          {
+            "name": "Lock size",
+            "type": "number",
+            "unit": "m",
+            "default": 0.008,
+            "min": 0.002,
+            "max": 0.03,
+            "description": "Across the root of one lock of hair"
+          },
+          {"name": "Clumping", "type": "number", "unit": "factor", "default": 0.6, "min": 0.0, "max": 1.0},
+          {
+            "name": "Hairline",
+            "type": "number",
+            "unit": "m",
+            "default": 0.0,
+            "min": -0.012,
+            "max": 0.03,
+            "description": "Moves the front up"
+          },
+          {
+            "name": "Temples",
+            "type": "number",
+            "unit": "m",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 0.04,
+            "description": "How far the hair has gone back at the temples"
+          },
+          {"name": "Hair width", "type": "number", "unit": "m", "default": 7e-05, "min": 2e-05, "max": 0.0002},
+          {"name": "Seed", "type": "integer", "default": 1, "min": 0, "max": 1000}
+        ],
+        "slots": ["Hair"]
+      }
+    ]
+  }
+}

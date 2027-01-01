@@ -45,6 +45,7 @@ The grey bodysuit is only for the pictures. It isn't included. These settings ma
 | Body | The Human body to sit on |  |
 | Detail | Hero for close-ups, Standard for a few metres away, Background for filling a scene | Hero, Standard, Background |
 | Clothes | Something else for it to rest on, such as a shirt. Leave it empty for none |  |
+| Rests on | A collection of other things it rests on, such as a desk. Leave it empty for none |  |
 | Hairs | For each square centimetre at Hero | 0 to 300 |
 | Length | Of the longest hair, along the strand | 10 to 700 mm |
 | Layers | 0 cuts everything to one level, like a bob. 1 makes every hair the same length | 0 to 1 |
@@ -68,6 +69,7 @@ The grey bodysuit is only for the pictures. It isn't included. These settings ma
 
 ## Limits
 
+- Where hair meets something in Rests on, up to about 1% of the strand pieces near it can still cut a corner. Each strand stops at the first thing in its way, and strands don't pile up on each other.
 - It's only for hair worn untied. For ponytails, buns and braids, use [Tied hair](https://github.com/StoryUniverseStudio/tied-hair).
 - The strands don't move with wind or motion. They settle again when the body changes.
 - Swept back at 1 still shows a little of the parting.
@@ -97,6 +99,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.3.0:** adds Rests on, so that long hair lies on a desk and doesn't go through it. With nothing chosen, every hairstyle stays the same
 - **1.2.0:** hangs down when the head of a [Human figure](https://github.com/StoryUniverseStudio/human-figure) tilts, and rests better on clothes. On a body that isn't posed, with no clothes chosen, nothing changes
 - **1.1.0:** adds Locs and Plaited, for locs and box braids. Both start off, and hair made with 1.0.0 stays the same
 - **1.0.0:** first version

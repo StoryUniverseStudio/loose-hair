@@ -43,6 +43,7 @@ put(obj, group, Body=body, Length=0.34, Curl=1.0, Curl_size=0.016, Lock_size=0.0
 - **It needs a hair curves object.** Blender doesn't draw strands that nodes make on a mesh.
 - **The same hairs stay in place** whatever the face does. The number of hairs, the hairline, Parting, Swept back, Seed and Detail change which hairs there are.
 - **Clothes** takes one object. The hair rests on it as well as on the body. Join several pieces first.
+- **Rests on** takes a collection, such as all the pieces of a desk. Each strand is followed from the head, so thin things work too. Don't put the body or its clothes in it.
 - **Curl size and Lock size go together.** Keep Lock size a little under Curl size, or the locks look like wires.
 - **Locs** is meant to be 0 or 1. Locks with too few hairs, which happens at the hairline, become short edge hair, so they don't hang over the face as wisps.
 - **Frizz above about 0.3** loosens the curls, as an afro needs. Below that, the hairs in a lock share one path.
